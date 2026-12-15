@@ -1,0 +1,22 @@
+# Environnement virtuel
+venv/
+.venv/
+env/
+
+# Fichiers temporaires de Python
+__pycache__/
+*.pyc
+
+# Notebooks : points de sauvegarde automatiques
+.ipynb_checkpoints/
+
+# Données issues de Trismegistos (non redistribuées)
+*.csv 
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/

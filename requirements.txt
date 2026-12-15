@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+pandas
+matplotlib
+seaborn
+networkx
+transformers
+torch
+streamlit
+st-annotated-text
